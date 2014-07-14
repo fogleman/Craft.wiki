@@ -1,1 +1,7 @@
-This is a test if anyone can add links to other projects on GitHub.
+## List of related projects
+
+* [ryansturmer/CraftBot](/ryansturmer/CraftBot) Example bot for fogleman/Craft, written in Python.
+* [ryansturmer/CraftBirds](/ryansturmer/CraftBirds) Implementation of the classic 'boids' for Fogleman's Minecraft Clone.
+* [emilis/craft-client](/emilis/craft-client) NodeJS client modules for Craft.
+* [emilis/Craft-textures](/emilis/Craft-textures) Hi-res texture pack for Craft.
+* [emilis/craft-mailbot](/emilis/craft-mailbot) Mailbot for Craft.
