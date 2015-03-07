@@ -5,4 +5,5 @@
 * [emilis/craft-client](/emilis/craft-client) NodeJS client modules for Craft.
 * [emilis/Craft-textures](/emilis/Craft-textures) Hi-res texture pack for Craft.
 * [emilis/craft-mailbot](/emilis/craft-mailbot) Mailbot for Craft.
+* [nicko-/craft_client](/nicko-/craft_client) Ruby client library.
 * [nicko-/logicbot](/nicko-/logicbot) Logicbot for Craft.
