@@ -7,3 +7,4 @@
 * [emilis/craft-mailbot](/emilis/craft-mailbot) Mailbot for Craft.
 * [nicko-/craft_client](/nicko-/craft_client) Ruby client library.
 * [nicko-/logicbot](/nicko-/logicbot) Logicbot for Craft.
+* [zoeweinberg/Craft](/zoeweinberg/Craft) More controls, Survival Mode, etcetera.
